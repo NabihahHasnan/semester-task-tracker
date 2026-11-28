@@ -55,9 +55,8 @@ export function demoData() {
 
 const tables=['semesters','courses','tasks','pages','attachments'];
 export async function fetchAll() {
-  const parts=await Promise.all(tables.map((table)=>supabase.from(table).select('*')));
-  for(let i=0;i<parts.length;i++) if(parts[i].error) throw new Error(`${tables[i]}: ${parts[i].error.message}`);
-  return Object.fromEntries(parts.map((part,index)=>[tables[index],part.data||[]]));
+  const parts=await Promise.all(tables.map(async table=>{const rows=[];for(let offset=0;;offset+=500){const {data,error}=await supabase.from(table).select('*').order('id').range(offset,offset+499);if(error)throw Error(`${table}: ${error.message}`);rows.push(...data);if(data.length<500)return rows}}));
+  return Object.fromEntries(parts.map((part,index)=>[tables[index],part]));
 }
 export async function saveRecord(table, record, userId) {
   const data={...record,user_id:userId};
