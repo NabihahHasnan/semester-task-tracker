@@ -1,0 +1,16 @@
+.rv-table th button{font:inherit;color:inherit;text-align:left;white-space:nowrap;cursor:pointer}.rv-table td{vertical-align:middle}.rv-status{border:1px solid transparent;border-radius:6px;padding:6px 8px;font:inherit;min-width:112px}.rv-status.sh-neutral{background:#efede9;color:#6d6862}.rv-columns{display:flex;flex-wrap:wrap;gap:12px;padding:12px 0}.rv-columns label{display:flex;align-items:center;gap:6px}.rv-table input[type=checkbox],.rv-columns input{accent-color:#8874c2}.rv-table th{resize:horizontal;overflow:auto;min-width:42px}.v2-dark .rv-status{color:#eee;background:#39334d}.rv-table .sh-actions{flex-wrap:nowrap}.rv-table td:first-child{width:34px}
+/* Compact tables; overrides the original project table minimum widths. */
+.sh-table.rv-table th.rv-select-cell,.sh-table.rv-table td.rv-select-cell{box-sizing:border-box;width:32px;min-width:32px;max-width:32px;padding:0 5px;text-align:center;resize:none;overflow:visible}
+.rv-select-cell input[type=checkbox]{width:14px;height:14px;margin:0;vertical-align:middle;cursor:pointer}
+.sh-table.rv-table th{resize:none;overflow:visible;position:relative}
+/* Native resize grip cannot reliably be made transparent cross-browser; use a custom grip. */
+.rv-table th .rv-grip{position:absolute;right:0;top:0;bottom:0;width:9px;cursor:col-resize;touch-action:none;opacity:0;background:linear-gradient(90deg,transparent 45%,#8874c2 45%,#8874c2 65%,transparent 65%)}
+.rv-table th:hover .rv-grip,.rv-table th .rv-grip:focus-visible{opacity:1}
+.sh-table.rv-table .rv-action-cell{width:142px;min-width:142px;white-space:nowrap;padding-left:6px;padding-right:6px}
+.sh-table.rv-table .rv-col-file_name{width:auto;min-width:130px}
+.sh-table.rv-table .rv-col-course,.sh-table.rv-table .rv-col-bytes{width:1%;white-space:nowrap}
+.sh-table.rv-table .rv-col-study_status{width:1%;white-space:nowrap}
+.sh-page .rv-icon{display:inline-flex;align-items:center;justify-content:center;flex:0 0 30px;width:30px;height:30px;padding:0;border:0;border-radius:6px;background:transparent;cursor:pointer;color:#6750a4}
+.sh-page .rv-icon-download{color:#456c96}.sh-page .rv-icon-edit{color:#746d79}.sh-page .rv-icon-delete{color:#a83d53}
+.sh-page .rv-icon:hover:not(:disabled){background:#eee8fa}.sh-page .rv-icon-delete:hover:not(:disabled){background:#fbe1e5}.sh-page .rv-icon:disabled{opacity:.4;cursor:not-allowed}.sh-page .rv-icon:focus-visible{outline:2px solid #8874c2;outline-offset:1px}
+.sh-table.rv-table .sh-actions{gap:3px}.sh-table:has(.rv-icon) td:last-child{min-width:142px}.v2-dark .sh-page .rv-icon{color:#c8b6f7}.v2-dark .sh-page .rv-icon-download{color:#a5c9f1}.v2-dark .sh-page .rv-icon-edit{color:#c8c0d0}.v2-dark .sh-page .rv-icon-delete{color:#f3a6b5}.v2-dark .sh-page .rv-icon:hover:not(:disabled){background:#454052}
