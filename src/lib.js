@@ -45,10 +45,10 @@ export function demoData() {
     ['Review semester outline','c580',2,d(-40),'Others','Done','Low','Replied','Course outline reviewed.'],
   ].map((r,i)=>({id:`task-${i+1}`,semester_id:semesterId,task_name:r[0],course_id:r[1],week:r[2],due_date:r[3],task_type:r[4],status:r[5],priority:r[6],replied:r[7],description:r[8],assignee:'Me',created_at:new Date().toISOString()}));
   const pages=[
-    {id:'page-1',parent_id:null,title:'All Brain Dumps',icon:'📝',content:'Quick ideas, lecture reminders and things to revisit.',sort_order:0},
+    {id:'page-1',parent_id:null,title:'Personal Notes',icon:'📝',content:'Quick ideas, lecture reminders and things to revisit.',sort_order:0},
     {id:'page-2',parent_id:null,title:'Resources & Materials',icon:'📚',content:'Keep helpful links, notes and revision resources here.',sort_order:1},
     {id:'page-3',parent_id:'page-2',title:'Study Websites',icon:'🌐',content:'Add your favourite study websites and learning links.',sort_order:0},
-    {id:'page-4',parent_id:null,title:'Doa Harian',icon:'🌿',content:'A calm space for personal notes.',sort_order:2},
+    {id:'page-4',parent_id:null,title:'Daily Prayers',icon:'🌿',content:'A calm space for personal notes.',sort_order:2},
   ];
   return { semesters:[{id:semesterId,title:'Semester 5',start_date:'2026-09-28',total_weeks:14,created_at:new Date().toISOString()}],courses,tasks,pages,attachments:[] };
 }
