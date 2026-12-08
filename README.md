@@ -2,8 +2,6 @@
 
 A Notion-inspired personal workspace for managing university studies, projects, revision materials and everyday thoughts. Built with React, Vite and Supabase, with a responsive interface, pastel colours and dark mode.
 
-**[Open Semester Hub](https://nabihahhasnan.github.io/semester-task-tracker/)**
-
 ![React](https://img.shields.io/badge/React-19-7470A9) ![Supabase](https://img.shields.io/badge/Database-Supabase-7FAD91) ![GitHub Pages](https://img.shields.io/badge/Hosting-GitHub%20Pages-E7C874)
 
 ## Contents
