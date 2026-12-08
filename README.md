@@ -33,6 +33,7 @@ A Notion-inspired personal workspace for managing university studies, projects, 
 | Workspace Settings | Themes, quick links, semester archiving, compression and backup tools |
 
 ### Academic workflow
+<img width="1891" height="837" alt="image" src="https://github.com/user-attachments/assets/6067267c-f28e-4a91-84fd-44424ed32049" />
 
 **Semesters:** Set the semester name, start date and total weeks (1–52). The current week is calculated using the Monday of the start-date week and the device's local date. Switch between semesters without mixing their academic records.
 
