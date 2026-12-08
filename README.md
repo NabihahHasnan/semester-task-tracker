@@ -61,10 +61,10 @@ A workspace-level inbox for capturing thoughts without requiring a semester, cou
 Enter one thought per line, with an optional trailing category:
 
 ```text
-Update station data @LOKA
+Update station data @WORK
 Revise Chapter 5 @STUDY
 Buy groceries @HOME
-Renew road tax @ CAR
+Renew road tax @CAR
 Research business ideas @BUSINESS
 ```
 
